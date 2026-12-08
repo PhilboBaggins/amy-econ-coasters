@@ -10,9 +10,13 @@ Related project: <https://github.com/PhilboBaggins/econ-head>
 
 ## Images
 
-| Amy                                 | Benno                                       | Dudley                                        | Econ                                                          | Piggy                                       |
-|-------------------------------------|---------------------------------------------|-----------------------------------------------|---------------------------------------------------------------|---------------------------------------------|
-| ![Photo of coaster](Amy/Result.jpg) | ![Photo of Benno coaster](Benno/Result.jpg) | ![Photo of Dudley coaster](Dudley/Result.jpg) | ![Photo of Econ coaster](./Econ/Media/2026-02-09-082108.jpeg) | ![Photo of Piggy coaster](Piggy/Result.jpg) |
+| Amy                                     | Benno                                       | Dudley                                        |
+|-----------------------------------------|---------------------------------------------|-----------------------------------------------|
+| ![Photo of Amy coaster](Amy/Result.jpg) | ![Photo of Benno coaster](Benno/Result.jpg) | ![Photo of Dudley coaster](Dudley/Result.jpg) |
+
+| Econ                                                          | Econ ("need more dog" expression)                                                     | Piggy                                       |
+|---------------------------------------------------------------|---------------------------------------------------------------------------------------|---------------------------------------------|
+| ![Photo of Econ coaster](./Econ/Media/2026-02-09-082108.jpeg) | ![Photo of Econ ("need more dog" expression) coaster](./EconNeedsMoreDog/Results.gif) | ![Photo of Piggy coaster](Piggy/Result.jpg) |
 
 The [Econ/Media](./Econ/Media/) directory contains more photos and a video of the Econ coasters.
 
