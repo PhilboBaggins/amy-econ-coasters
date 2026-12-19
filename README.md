@@ -10,6 +10,8 @@ Related project: <https://github.com/PhilboBaggins/econ-head>
 
 ## Images
 
+Note: Most of the photos below have what looks like a strange black smudge on them (e.g. Amy and Benno's neck, Dudley's nose, etc). This isn't really on the coasters; its just an issue with the camera.
+
 | Amy                                     | Benno                                       | Dudley                                        |
 |-----------------------------------------|---------------------------------------------|-----------------------------------------------|
 | ![Photo of Amy coaster](Amy/Result.jpg) | ![Photo of Benno coaster](Benno/Result.jpg) | ![Photo of Dudley coaster](Dudley/Result.jpg) |
